@@ -1,0 +1,18 @@
+{
+  "className": "Tool",
+  "properties": {
+    "CanBeDropped": false,
+    "RequiresHandle": true
+  },
+  "children": [
+    {
+      "name": "Handle",
+      "className": "Part",
+      "properties": {
+        "Size": [0.35, 5.5, 0.35],
+        "Color": [0.45, 0.32, 0.2],
+        "Material": "Wood"
+      }
+    }
+  ]
+}

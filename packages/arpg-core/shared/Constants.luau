@@ -1,0 +1,53 @@
+local Constants = {
+	MAX_HEALTH = 100,
+	MAX_STAMINA = 100,
+	MAX_MANA = 100,
+
+	STAMINA_REGEN_RATE = 15,
+	STAMINA_REGEN_DELAY = 1.5,
+
+	MANA_REGEN_RATE = 1,
+
+	HEALTH_REGEN_AMOUNT = 5,
+	HEALTH_REGEN_INTERVAL = 5,
+
+	DEFLECT_WINDOW_MIN = 0.1,
+	DEFLECT_WINDOW_MAX = 0.15,
+
+	BLOCK_MAX_DURATION = 1,
+	BLOCK_COOLDOWN = 5,
+
+	BLOCK_DRAIN_PER_SEC = 5,
+	DODGE_COST = 25,
+
+	COMBO_RESET_TIME = 0.8,
+	COMBO_MAX = 3,
+
+	DASH_DURATION = 0.25,
+	DASH_SPEED = 35,
+
+	ANIM_ATTACK_1 = "Punch",
+	ANIM_ATTACK_2 = "Kick",
+	ANIM_ATTACK_3 = "Bone Break",
+	ANIM_BLOCK = "Block",
+	ANIM_WALK = "Walk",
+	ANIM_RUN = "Run",
+
+	BLOCK_SPEED_MULTIPLIER = 0.6,
+	DEFAULT_WALKSPEED = 16,
+	RUN_SPEED_THRESHOLD = 12,
+
+	ENABLE_WEAPONS = false,
+
+	DEFAULT_CLASS = "Swordsman",
+	CLASS_WEAPONS = {
+		Swordsman = "IronSword",
+		Assassin = "Daggers",
+		Mage = "Staff",
+	},
+
+	SOUND_DEFLECT = "Deflect",
+	SOUND_SHIELD_BREAK = "ShieldBreak",
+}
+
+return Constants

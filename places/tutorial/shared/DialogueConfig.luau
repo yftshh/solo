@@ -1,0 +1,16 @@
+local DialogueConfig = {
+	PLAYER_RESPONSE_READ_DELAY = 2,
+	NPC_NAME = "DialogueNPC",
+	NPC_MODEL_ASSET_ID = 17257742152,
+	NPC_SPAWN_POSITION = Vector3.new(0, 0, -25),
+
+	TRIGGER_OFFSET = 4,
+	TRIGGER_OUTER_RADIUS = 3.5,
+	TRIGGER_FLAT_PITCH = -math.pi / 2,
+	TRIGGER_HEIGHT = 0.3,
+	TRIGGER_HALF_THICKNESS = 0.1,
+	TRIGGER_YAW_OFFSET = 0,
+	TRIGGER_TEMPLATE_NAME = "DialogueTriggerTemplate",
+}
+
+return DialogueConfig

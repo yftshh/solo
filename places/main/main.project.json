@@ -1,0 +1,105 @@
+{
+  "name": "MainGame",
+  "tree": {
+    "$className": "DataModel",
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Ambient": [0.373, 0.451, 0.686],
+        "OutdoorAmbient": [0.294, 0.373, 0.608],
+        "Brightness": 2.3,
+        "ClockTime": 20,
+        "ColorShift_Top": [0.275, 0.373, 0.667],
+        "ColorShift_Bottom": [0.176, 0.216, 0.412],
+        "EnvironmentDiffuseScale": 0.9,
+        "EnvironmentSpecularScale": 0.75,
+        "ExposureCompensation": 0.18,
+        "GlobalShadows": true
+      }
+    },
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "../../packages/arpg-core/shared"
+      },
+      "RemoteEvents": {
+        "$path": "../../packages/arpg-core/remotes"
+      },
+      "Weapons": {
+        "$path": "../../packages/arpg-core/assets/weapons"
+      },
+      "Sounds": {
+        "$className": "Folder",
+        "Deflect": {
+          "$path": "../../packages/arpg-core/assets/sounds/Deflect.model.json"
+        },
+        "ShieldBreak": {
+          "$path": "../../packages/arpg-core/assets/sounds/ShieldBreak.model.json"
+        }
+      },
+      "Effects": {
+        "$className": "Folder",
+        "$path": "../../packages/arpg-core/assets/effects"
+      },
+      "Animations": {
+        "$className": "Folder",
+        "FightingAnimations": {
+          "$path": "../../packages/arpg-core/assets/animations/FightingAnimations.rbxm"
+        },
+        "Block": {
+          "$path": "../../packages/arpg-core/assets/animations/Block.rbxm"
+        }
+      },
+      "ClientModules": {
+        "$className": "Folder",
+        "SkillInput": {
+          "$path": "../../packages/arpg-core/client/SkillInput.luau"
+        },
+        "BlockInput": {
+          "$path": "../../packages/arpg-core/client/BlockInput.luau"
+        },
+        "AnimationController": {
+          "$path": "../../packages/arpg-core/client/AnimationController.luau"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "PlayerStatsServer": {
+        "$path": "../../packages/arpg-core/server/PlayerStatsServer.server.luau"
+      },
+      "CombatManager": {
+        "$path": "../../packages/arpg-core/server/CombatManager.luau"
+      },
+      "HollowPurpleConfig": {
+        "$path": "../../packages/arpg-core/server/HollowPurpleConfig.luau"
+      },
+      "HollowPurpleSkill": {
+        "$path": "../../packages/arpg-core/server/HollowPurpleSkill.luau"
+      },
+      "CombatManagerInit": {
+        "$path": "../../packages/arpg-core/server/CombatManagerInit.server.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$properties": {
+        "CameraMinZoomDistance": 12,
+        "CameraMaxZoomDistance": 12
+      },
+      "StarterPlayerScripts": {
+        "CharacterClientController": {
+          "$path": "../../packages/arpg-core/client/CharacterClientController.client.luau"
+        },
+        "CombatFeedback": {
+          "$path": "../../packages/arpg-core/client/CombatFeedback.client.luau"
+        },
+        "LightingClient": {
+          "$path": "../../packages/arpg-core/client/LightingClient.client.luau"
+        }
+      }
+    },
+    "StarterGui": {
+      "GameHUD": {
+        "$path": "../../packages/arpg-core/gui/GameHUD"
+      }
+    }
+  }
+}

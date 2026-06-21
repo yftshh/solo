@@ -1,0 +1,196 @@
+{
+  "name": "Tutorial",
+  "servePort": 34872,
+  "tree": {
+    "$className": "DataModel",
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Ambient": [0.373, 0.451, 0.686],
+        "OutdoorAmbient": [0.294, 0.373, 0.608],
+        "Brightness": 2.3,
+        "ClockTime": 20,
+        "ColorShift_Top": [0.275, 0.373, 0.667],
+        "ColorShift_Bottom": [0.176, 0.216, 0.412],
+        "EnvironmentDiffuseScale": 0.9,
+        "EnvironmentSpecularScale": 0.75,
+        "ExposureCompensation": 0.18,
+        "GlobalShadows": true
+      }
+    },
+    "ReplicatedStorage": {
+      "Shared": {
+        "$className": "Folder",
+        "Constants": {
+          "$path": "packages/arpg-core/shared/Constants.luau"
+        },
+        "CombatConfig": {
+          "$path": "packages/arpg-core/shared/CombatConfig.luau"
+        },
+        "CombatVFX": {
+          "$path": "packages/arpg-core/shared/CombatVFX.luau"
+        },
+        "CollisionGroups": {
+          "$path": "packages/arpg-core/shared/CollisionGroups.luau"
+        },
+        "DebugLog": {
+          "$path": "packages/arpg-core/shared/DebugLog.luau"
+        },
+        "DialogueTree": {
+          "$path": "places/tutorial/shared/DialogueTree.luau"
+        },
+        "DialogueConfig": {
+          "$path": "places/tutorial/shared/DialogueConfig.luau"
+        }
+      },
+      "RemoteEvents": {
+        "$className": "Folder",
+        "AttackRequest": {
+          "$path": "packages/arpg-core/remotes/AttackRequest.model.json"
+        },
+        "ToggleBlock": {
+          "$path": "packages/arpg-core/remotes/ToggleBlock.model.json"
+        },
+        "BlockState": {
+          "$path": "packages/arpg-core/remotes/BlockState.model.json"
+        },
+        "DodgeRequest": {
+          "$path": "packages/arpg-core/remotes/DodgeRequest.model.json"
+        },
+        "UseSkill1": {
+          "$path": "packages/arpg-core/remotes/UseSkill1.model.json"
+        },
+        "UpdateHUD": {
+          "$path": "packages/arpg-core/remotes/UpdateHUD.model.json"
+        },
+        "CombatFeedback": {
+          "$path": "packages/arpg-core/remotes/CombatFeedback.model.json"
+        },
+        "PlayPlayerSound": {
+          "$path": "packages/arpg-core/remotes/PlayPlayerSound.model.json"
+        },
+        "StartDialogue": {
+          "$path": "places/tutorial/remotes/StartDialogue.model.json"
+        },
+        "SubmitDialogueChoice": {
+          "$path": "places/tutorial/remotes/SubmitDialogueChoice.model.json"
+        },
+        "EndDialogue": {
+          "$path": "places/tutorial/remotes/EndDialogue.model.json"
+        },
+        "MobDied": {
+          "$path": "places/tutorial/remotes/MobDied.model.json"
+        },
+        "SpawnPhase2Mobs": {
+          "$path": "places/tutorial/remotes/SpawnPhase2Mobs.model.json"
+        }
+      },
+      "Weapons": {
+        "$path": "packages/arpg-core/assets/weapons"
+      },
+      "Sounds": {
+        "$className": "Folder",
+        "Deflect": {
+          "$path": "packages/arpg-core/assets/sounds/Deflect.model.json"
+        },
+        "ShieldBreak": {
+          "$path": "packages/arpg-core/assets/sounds/ShieldBreak.model.json"
+        }
+      },
+      "Effects": {
+        "$className": "Folder",
+        "$path": "packages/arpg-core/assets/effects"
+      },
+      "Animations": {
+        "$className": "Folder",
+        "FightingAnimations": {
+          "$path": "packages/arpg-core/assets/animations/FightingAnimations.rbxm"
+        },
+        "Block": {
+          "$path": "packages/arpg-core/assets/animations/Block.rbxm"
+        }
+      },
+      "ClientModules": {
+        "$className": "Folder",
+        "SkillInput": {
+          "$path": "packages/arpg-core/client/SkillInput.luau"
+        },
+        "BlockInput": {
+          "$path": "packages/arpg-core/client/BlockInput.luau"
+        },
+        "AnimationController": {
+          "$path": "packages/arpg-core/client/AnimationController.luau"
+        },
+        "DialogueState": {
+          "$path": "places/tutorial/client/DialogueState.luau"
+        },
+        "DialogueUI": {
+          "$path": "places/tutorial/client/DialogueUI.luau"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "PlayerStatsServer": {
+        "$path": "packages/arpg-core/server/PlayerStatsServer.server.luau"
+      },
+      "CombatManager": {
+        "$path": "packages/arpg-core/server/CombatManager.luau"
+      },
+      "HollowPurpleConfig": {
+        "$path": "packages/arpg-core/server/HollowPurpleConfig.luau"
+      },
+      "HollowPurpleSkill": {
+        "$path": "packages/arpg-core/server/HollowPurpleSkill.luau"
+      },
+      "CombatManagerInit": {
+        "$path": "packages/arpg-core/server/CombatManagerInit.server.luau"
+      },
+      "TutorialMobSpawner": {
+        "$path": "places/tutorial/server/TutorialMobSpawner.server.luau"
+      },
+      "LightingConfig": {
+        "$path": "places/tutorial/server/LightingConfig.server.luau"
+      },
+      "DialogueServerController": {
+        "$path": "places/tutorial/server/DialogueServerController.server.luau"
+      },
+      "DialogueService": {
+        "$path": "places/tutorial/server/DialogueService.luau"
+      },
+      "MobConfig": {
+        "$path": "places/tutorial/server/MobConfig.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$properties": {
+        "CameraMinZoomDistance": 12,
+        "CameraMaxZoomDistance": 12
+      },
+      "StarterPlayerScripts": {
+        "CharacterClientController": {
+          "$path": "packages/arpg-core/client/CharacterClientController.client.luau"
+        },
+        "CombatFeedback": {
+          "$path": "packages/arpg-core/client/CombatFeedback.client.luau"
+        },
+        "LightingClient": {
+          "$path": "packages/arpg-core/client/LightingClient.client.luau"
+        },
+        "DialogueClientController": {
+          "$path": "places/tutorial/client/DialogueClientController.client.luau"
+        },
+        "TutorialDebug": {
+          "$path": "places/tutorial/client/TutorialDebug.client.luau"
+        }
+      }
+    },
+    "StarterGui": {
+      "GameHUD": {
+        "$path": "packages/arpg-core/gui/GameHUD"
+      },
+      "DialogueUI": {
+        "$path": "places/tutorial/gui/DialogueUI"
+      }
+    }
+  }
+}
